@@ -20,7 +20,7 @@
     <properties>
         <java.version>25</java.version>
         <revision>0.3.0-SNAPSHOT</revision>
-        <jline.version>4.7.0</jline.version>
+        <jline.version>4.7.1</jline.version>
         <picocli.version>4.7.7</picocli.version>
         <lavaplayer.version>2.2.7</lavaplayer.version>
         <!-- LavaPlayer's name for this build machine's platform; set by the natives-* profiles below -->
@@ -65,12 +65,12 @@
             <dependency>
                 <groupId>org.mozilla</groupId>
                 <artifactId>rhino</artifactId>
-                <version>1.7.14.1</version>
+                <version>1.9.2</version>
             </dependency>
             <dependency>
                 <groupId>org.mozilla</groupId>
                 <artifactId>rhino-engine</artifactId>
-                <version>1.7.14.1</version>
+                <version>1.9.2</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
